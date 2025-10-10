@@ -3,7 +3,8 @@
 }
 
 :root {
-    --primary-color: var(--primary-color);
+    --primary-color: #10375;
+    --secondary-color: #2e80ce;
 }
 
 html,
@@ -19,4 +20,247 @@ body {
     font-size: 1.6rem;
     font-family: "Sora", sans-serif;
 }
+/* =========== Common  ============ */
+.container {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
 
+a {
+    text-decoration: none;
+}
+
+/* .btn {
+    display: inline-block;
+    min-width: 186px;
+    padding: 0 16px;
+    line-height: 68px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 14px;
+    background: var(--primary-color);
+    box-shadow: 0 10px 50px 0 rgba(0, 0, 0, 0.05);
+    border: 1px solid transparent;
+    transition: all ease 0.25s;
+} */
+
+.btn {
+    --height: 60px;
+
+    display: inline-block;
+    height: var(--height);
+    padding: 0 20px;
+    color: #fff;
+    text-align: center;
+    font-size: 1.6rem;
+    line-height: var(--height);
+    font-weight: 400;
+    background-color: var(--secondary-color);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    min-width: 205px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    color: var(--primary-color);
+    background-color: #fff;
+    border-color: var(--primary-color);
+}
+
+.line-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: var(--line-clamp, 2);
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp.one-line {
+    --line-clamp: 1;
+}
+
+.line-clamp.two-line {
+    --line-clamp: 2;
+}
+
+.line-clamp.three-line {
+    --line-clamp: 3;
+}
+
+.break-all {
+    word-break: break-all;
+}
+
+.heading {
+    font-weight: 700;
+    color: #0d1111;
+}
+
+/* =========================== Header ======================== */
+header {
+    min-height: 100vh;
+    background-color: #10375c;
+    padding-top: 30px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1em;
+    display: inline-flex;
+    position: relative;
+}
+
+.logo__circle {
+    font-size: 1em;
+}
+
+.logo__circle::before,
+.logo__circle::after {
+    content: "";
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.logo__circle::before {
+    width: 3em;
+    height: 3em;
+    background-color: var(--secondary-color);
+}
+
+.logo__circle::after {
+    position: absolute;
+    top: 1.1em;
+    left: 1.1em;
+    width: 1.6em;
+    height: 1.6em;
+    background-color: #fff;
+}
+
+.logo__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 1em;
+    color: #fff;
+    margin-left: 8px;
+}
+
+.logo__tex--top {
+    font-size: 1.8em;
+    font-weight: 400;
+}
+
+.logo__tex--bot {
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+.navbar__list {
+    display: flex;
+}
+
+.act__login,
+.navbar__link {
+    padding: 4px 21px;
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1.75; /* 175% */
+    color: #c9d2da;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+    text-shadow: 1px 0 0 #fff;
+}
+
+.navbar__link--active::before {
+    position: relative;
+    top: -2px;
+    left: -8px;
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.action__signup {
+    --height: 44px;
+    min-width: 104px;
+}
+
+/* ============= Hero ============= */
+.hero {
+    margin-top: 76px;
+    display: flex;
+    gap: 105px;
+    align-items: center;
+}
+
+.hero__content,
+.hero__media {
+    flex: 1;
+}
+
+.hero__heading {
+    color: #fff;
+    font-size: 7rem;
+    font-weight: 600;
+    line-height: 1.14; /* 114.286% */
+    letter-spacing: -0.14rem;
+}
+
+.hero__desc {
+    margin-top: 22px;
+    color: #c9d2da;
+    font-size: 1.8rem;
+    font-weight: 300;
+    line-height: 1.66; /* 166.667% */
+}
+
+.hero-cta {
+    margin-top: 38px;
+    display: flex;
+    gap: 38px;
+    align-items: center;
+}
+
+.hero__phone {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.66; /* 166.667% */
+}
+
+/* ++++++++++++ Hero media +++++++++++ */
+.hero__media {
+    display: flex;
+    align-items: center;
+}
+
+.hero__img {
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.hero__img--main {
+    width: 330px;
+    height: 540px;
+    margin-right: -6px;
+    position: relative;
+}
+
+.hero__img--sub {
+    width: 210px;
+    height: 410px;
+}
